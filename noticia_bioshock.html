@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página Web LAUFE</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="imagenes/logobusqueda.png" type="image/png" sizes="64x64" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="page-container">
+    <div class="main-content">
+
+      <!-- SIDEBAR -->
+      <div id="sidebar" class="sidebar hidden">
+        <ul>
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </div>
+
+      <!-- LOGIN MODAL -->
+      <div id="login-modal" class="login-modal hidden">
+        <form id="login-form" class="login-form" novalidate>
+          <span id="close-login" class="login-close" title="Cerrar">&times;</span>
+          <h2>Iniciar sesión</h2>
+          <input type="text" id="username" name="username" placeholder="Usuario" required />
+          <input type="password" id="password" name="password" placeholder="Contraseña" required />
+          <button type="submit">Entrar</button>
+          <button type="button" id="register-btn" class="register-button">Registrarse</button>
+          <p id="login-message" style="margin-top:5px; font-weight:600;"></p>
+        </form>
+      </div>
+
+      <!-- HEADER -->
+      <header class="top-bar">
+        <div class="left-icons">
+          <button id="menu-btn" class="menu-btn glow-hover" aria-label="Abrir menú lateral">
+            <img src="imagenes/menu.png" alt="Menú" class="icon-btn large-icon" />
+          </button>
+          <button id="user-btn" class="user-btn glow-hover" aria-label="Abrir login">
+            <img src="imagenes/icono de ususario.png" alt="Login" class="icon-btn large-icon" />
+          </button>
+          <button id="logout-btn" class="glow-hover hidden" aria-label="Cerrar sesión">
+            <img src="imagenes/cerrar.png" alt="Logout" class="icon-btn large-icon" />
+          </button>
+        </div>
+
+        <div class="logo-container">
+          <a href="index.html">
+            <img src="imagenes/laufelogo.png" alt="Logo LAUFE" class="logo" />
+          </a>
+        </div>
+
+        <div class="right-icons">
+          <button id="darkmode-btn" class="glow-hover" aria-label="Cambiar modo oscuro/claro">
+            <img src="imagenes/modonoche.png" alt="Modo Oscuro" class="icon-btn large-icon" />
+          </button>
+        </div>
+      </header>
+
+      <!-- NAVBAR -->
+      <nav class="main-navbar">
+        <ul class="nav-links">
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </nav>
+
+      <!-- CONTENIDO CENTRAL -->
+      <section class="contenido-central noticia-detalle">
+        <h1>Un remake de BioShock 1 habría sido cancelado y el desarrollo de BioShock 4 no va bien</h1>
+        <p><em>Publicado el 15 de agosto de 2025 por LAUFE</em></p>
+        <img src="imagenes/BioShock-Remastered-Collection.jpg" alt="Bioshock" class="noticia-img" />
+
+        <p>
+          El periodista de Bloomberg Jason Schreier afirma que 2K Games canceló un remake del primer BioShock a principios del año. No sabemos porqué. Claro está, los fans tiene más ganas de ver la cuarta entrega, que fue anunciada en 2019.
+        </p>
+
+        <p>
+          BioShock 4 ya lleva en desarrollo más de una década. Hará poco, el juego fallaba una prueba organizada por 2K, lo que resultó en un cambio en el liderazgo del proyecto y borrón y cuenta nueva en lo que a narrativa se refiere. De hecho, hay empleados preocupados por ser despedidos tras todo esto.
+        </p>
+
+        <p>
+          Un portavoz de 2K se ha pronunciado sobre el estado actual de BioShock 4.
+        </p>
+
+        <p>
+          "Seguimos trabajando duro para procurar que BioShock tenga el mejor futuro posible. Ahora tenemos un buen juego, sí, pero estamos decididos a que sea uno genial. Estamos trabajando codo con codo con los líderes del estudio para que sea así".
+        </p>
+      </section>
+
+      <!-- FOOTER CONTACTO Y REDES -->
+      <div class="footer-info-completa">
+        <div class="info-contacto">
+          <div class="info-item">
+            <img src="imagenes/Ubicanos.png" alt="Ubicación" class="info-icon" />
+            <span>Ubícanos: <a href="https://www.google.com/maps/place/Santa+Fe+de+la+Vera+Cruz,+Santa+Fe/" target="_blank">Santa Fe, Argentina</a></span>
+          </div>
+          <div class="info-item">
+            <img src="imagenes/Contactanos.png" alt="Contacto" class="info-icon" />
+            <span>Contáctanos: +54 342 123 1234</span>
+          </div>
+        </div>
+
+        <div class="social-icons">
+
+          <a href="acerca.html" class="acerca" title="Acerca de">
+            <img src="Imagenes/15659.png" alt="Acerca de" />
+          </a>
+          <a href="https://www.facebook.com" class="facebook" target="_blank">
+            <img src="imagenes/chatting_social_media_logo_brand_application_facebook_icon_197309.png" alt="Facebook" />
+          </a>
+          <a href="https://x.com/" class="twitter" target="_blank">
+            <img src="imagenes/1485969399-twitersocialnetworkbrandlogo_78853.png" alt="Twitter" />
+          </a>
+          <a href="https://www.instagram.com" class="instagram" target="_blank">
+            <img src="imagenes/1485969402-instagramsocialnetworkbrandlogo_78830.png" alt="Instagram" />
+          </a>
+          <a href="https://www.youtube.com" class="youtube" target="_blank">
+            <img src="imagenes/1485968573-youtubesocialnetworkbrandlogo_78855.png" alt="YouTube" />
+          </a>
+        </div>
+      </div>
+
+      <!-- FOOTER FINAL -->
+      <section class="bloque-doble">
+        <footer>
+          <p class="copyright">
+            Copyright LAUFE 2025 - Esta página está hecha para Proyecto Final.
+          </p>
+        </footer>
+      </section>
+
+    </div>
+  </div>
+</body>
+</html>

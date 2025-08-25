@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página Web LAUFE</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="imagenes/logobusqueda.png" type="image/png" sizes="64x64" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="page-container">
+    <div class="main-content">
+
+      <!-- sidebar -->
+      <div id="sidebar" class="sidebar hidden">
+        <ul>
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </div>
+
+      <!-- login modal -->
+      <div id="login-modal" class="login-modal hidden">
+        <form id="login-form" class="login-form" novalidate>
+          <span id="close-login" class="login-close" title="Cerrar">&times;</span>
+          <h2>Iniciar sesión</h2>
+          <input type="text" id="username" name="username" placeholder="Usuario" required />
+          <input type="password" id="password" name="password" placeholder="Contraseña" required />
+          <button type="submit">Entrar</button>
+          <button type="button" id="register-btn" class="register-button">Registrarse</button>
+          <p id="login-message" style="margin-top:5px; font-weight:600;"></p>
+        </form>
+      </div>
+
+      <!-- header -->
+      <header class="top-bar">
+        <div class="left-icons">
+          <button id="menu-btn" class="menu-btn glow-hover" aria-label="Abrir menú lateral">
+            <img src="imagenes/menu.png" alt="Menú" class="icon-btn large-icon" />
+          </button>
+          <button id="user-btn" class="user-btn glow-hover" aria-label="Abrir login">
+            <img src="imagenes/icono de ususario.png" alt="Login" class="icon-btn large-icon" />
+          </button>
+          <button id="logout-btn" class="glow-hover hidden" aria-label="Cerrar sesión">
+            <img src="imagenes/cerrar.png" alt="Logout" class="icon-btn large-icon" />
+          </button>
+        </div>
+
+        <div class="logo-container">
+          <a href="index.html">
+            <img src="imagenes/laufelogo.png" alt="Logo LAUFE" class="logo" />
+          </a>
+        </div>
+
+        <div class="right-icons">
+          <button id="darkmode-btn" class="glow-hover" aria-label="Cambiar modo oscuro/claro">
+            <img src="imagenes/modonoche.png" alt="Modo Oscuro" class="icon-btn large-icon" />
+          </button>
+        </div>
+      </header>
+
+      <!-- navbar -->
+      <nav class="main-navbar">
+        <ul class="nav-links">
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </nav>
+
+      <!-- noticias destacadas -->
+      <section class="contenido-central noticias">
+        <h2>Noticias Destacadas</h2>
+        <div class="news-list">
+          <a href="noticia1.html" class="news-item">
+            <div class="news-image-container">
+              <img src="imagenes/re9.jpeg" alt="Noticia 1" />
+              <div class="news-overlay">
+                <h3 class="news-title">Primer trailer de Resident Evil Requiem</h3>
+              </div>
+            </div>
+          </a>
+
+          <a href="noticia2.html" class="news-item">
+            <div class="news-image-container">
+              <img src="imagenes/shf.jpg" alt="Noticia 2" />
+              <div class="news-overlay">
+                <h3 class="news-title">¡Revelación de Silent Hill f!</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- más noticias -->
+      <section class="contenido-central mas-noticias">
+        <h2>Más noticias</h2>
+        <div class="news-list more-news-list">
+          <a href="noticia3.html" class="news-item">
+            <div class="news-image-container">
+              <img src="imagenes/WolverinePS5logo.png" alt="Noticia 3" />
+              <div class="news-overlay">
+                <h3 class="news-title">Revelacion de Marvels Wolverine</h3>
+              </div>
+            </div>
+          </a>
+
+          <a href="noticia4.html" class="news-item">
+            <div class="news-image-container">
+              <img src="imagenes/cyberpunk.jpg" alt="Noticia 4" />
+              <div class="news-overlay">
+                <h3 class="news-title">Actualización importante para Cyberpunk2077</h3>
+              </div>
+            </div>
+          </a>
+
+          <a href="noticia5.html" class="news-item">
+            <div class="news-image-container">
+              <img src="imagenes/Ghost-of-Yotei-Artwork.jpg" alt="Noticia 5" />
+              <div class="news-overlay">
+                <h3 class="news-title">Nuevas imagnes de Ghost of Yotei</h3>
+              </div>
+            </div>
+          </a>
+
+          <a href="noticia6.html" class="news-item">
+            <div class="news-image-container">
+              <img src="imagenes/xbox.png" alt="Noticia 6" />
+              <div class="news-overlay">
+                <h3 class="news-title">Rumores sobre la nueva consola de Xbox</h3>
+              </div>
+            </div>
+          </a>
+
+          <a href="noticia7.html" class="news-item">
+            <div class="news-image-container">
+              <img src="imagenes/tlou.jpeg" alt="Noticia 7" />
+              <div class="news-overlay">
+                <h3 class="news-title">Criticas hacia The last of Us Temporada 2</h3>
+              </div>
+            </div>
+          </a>
+
+          <a href="noticia8.html" class="news-item">
+            <div class="news-image-container">
+              <img src="imagenes/spiderman2.jpg" alt="Noticia 8" />
+              <div class="news-overlay">
+                <h3 class="news-title">Malas criticas para Marvel Spiderman 2</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- noticias varias y sidebar -->
+      <section class="noticias-varias-section">
+        <div class="noticias-varias-container">
+
+          <!-- columna de noticias -->
+          <div class="noticias-varias">
+            <div class="noticia-varia">
+              <img src="imagenes/silkson.jpg" alt="silksong">
+              <div class="noticia-info">
+                <span class="tiempo">hace 5 horas</span>
+                <h3><a href="noticia_hollow.html">Se ha confirmado que Hollow Knight Silksong se lanzará este año.</a></h3>
+                <p><small>La secuela de Hollow Knight se anunció en febrero de 2019. Han pasado más de seis años desde entonces...</small></p>
+              </div>
+            </div>
+
+            <div class="noticia-varia">
+              <img src="imagenes/BIOSHOCK.jpg" alt="bioshock">
+              <div class="noticia-info">
+                <span class="tiempo">hace 24 horas</span>
+                <h3><a href="noticia_bioshock.html">Un remake de BioShock 1 habría sido cancelado y el desarrollo de BioShock 4 no va bien</a></h3>
+                <p><small>Malas noticias para los fans de BioShock que esperan saber más sobre el futuro de la saga...</small></p>
+              </div>
+            </div>
+
+            <div class="noticia-varia">
+              <img src="imagenes/gtavc.jpg" alt="gtavc">
+              <div class="noticia-info">
+                <span class="tiempo">hace 3 horas</span>
+                <h3><a href="noticia_gtavc.html">Ya es posible jugar en primera persona a GTA Vice city con graficos modernos gracias a este mod</a></h3>
+                <p><small>Los mods llegan a Grand Theft Auto: Vice City Nextgen Edition...</small></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- columna lateral -->
+          <aside class="lanzamientos-sidebar">
+            <h3>PRÓXIMOS LANZAMIENTOS</h3>
+            <ul class="lista-lanzamientos">
+              <li><span>2 sep</span> Metal Eden <em>PS5 XSX PC</em></li>
+              <li><span>4 sep</span> Star Wars Outlaws <em>PS5 XSX Switch2 PC</em></li>
+              <li><span>5 sep</span> NBA 2K26 <em>PS5 XSX PS4 One Switch2 PC</em></li>
+              <li><span>5 sep</span> Daemon X Machina: Titanic Scion <em>PS5 XSX Switch2 PC</em></li>
+              <li><span>8 sep</span> Baby Steps <em>PS5 PC</em></li>
+              <li><span>12 sep</span> Borderlands 4 <em>PS5 XSX PC</em></li>
+              <li><span>22 sep</span> Endless Legend 2 (EA) <em>PC</em></li>
+              <li><span>23 sep</span> Slime Rancher 2 <em>PS5 XSX PC</em></li>
+              <li><span>23 sep</span> Hotel Barcelona <em>PS5 XSX PC</em></li>
+              <li><span>25 sep</span> Silent Hill: f <em>PS5 XSX PC</em></li>
+              <li><span>25 sep</span> Sonic Racing: CrossWorlds <em>PS5 XSX Switch PC</em></li>
+            </ul>
+          </aside>
+
+        </div>
+      </section>
+
+      <!-- ranking mensual -->
+      <div class="bloque-lista">
+        <h2 class="bloque-titulo">RANKING DE JUEGOS MENSUAL</h2>
+        <ul class="lista-simple">
+          <li><strong>1.</strong> <a href="https://store.steampowered.com/app/1245620/ELDEN_RING/" target="_blank">Elden Ring</a></li>
+          <li><strong>2.</strong> <a href="https://store.steampowered.com/app/1608070/FINAL_FANTASY_VII_REBIRTH/" target="_blank">Final Fantasy VII Rebirth</a></li>
+          <li><strong>3.</strong> <a href="https://store.steampowered.com/app/2050650/Resident_Evil_4/" target="_blank">Resident Evil 4 Remake</a></li>
+          <li><strong>4.</strong> <a href="https://store.steampowered.com/app/1817070/Marvels_SpiderMan_Remastered/" target="_blank">Spider-Man Remastered</a></li>
+          <li><strong>5.</strong> <a href="https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/" target="_blank">Hollow Knight: Silksong</a></li>
+        </ul>
+      </div>
+
+      <!-- trailers destacados -->
+      <div class="bloque-lista">
+        <h2 class="bloque-titulo">TRAILERS DESTACADOS</h2>
+        <ul class="lista-simple">
+          <li><a href="https://www.youtube.com/watch?v=KOhs9ZLImgE" target="_blank">Final Fantasy VII Rebirth</a></li>
+          <li><a href="https://www.youtube.com/watch?v=qLZenOn7WUo&t=2s" target="_blank">Elden Ring Shadow of the Erdtree</a></li>
+          <li><a href="https://www.youtube.com/watch?v=rCIV0y8jNy4" target="_blank">Spider-Man 2</a></li>
+          <li><a href="https://www.youtube.com/watch?v=4YEKb4i3Pbw" target="_blank">Avowed</a></li>
+          <li><a href="https://www.youtube.com/watch?v=sKMayCD1u3w" target="_blank">Metal Gear Delta</a></li>
+        </ul>
+      </div>
+
+      <!-- contacto y redes -->
+      <div class="footer-info-completa">
+        <div class="info-contacto">
+          <div class="info-item">
+            <img src="imagenes/Ubicanos.png" alt="Ubicación" class="info-icon" />
+            <span>Ubícanos: <a href="https://www.google.com/maps/place/Santa+Fe+de+la+Vera+Cruz,+Santa+Fe/" target="_blank">Santa Fe, Argentina</a></span>
+          </div>
+          <div class="info-item">
+            <img src="imagenes/Contactanos.png" alt="Contacto" class="info-icon" />
+            <span>Contáctanos: +54 342 123 1234</span>
+          </div>
+        </div>
+
+        <div class="social-icons">
+
+          <a href="acerca.html" class="acerca" title="Acerca de">
+    <img src="Imagenes/15659.png" alt="Acerca de" />
+  </a>
+
+          <a href="https://www.facebook.com" class="facebook" target="_blank">
+            <img src="imagenes/chatting_social_media_logo_brand_application_facebook_icon_197309.png" alt="Facebook" />
+          </a>
+          <a href="https://x.com/" class="twitter" target="_blank">
+            <img src="imagenes/1485969399-twitersocialnetworkbrandlogo_78853.png" alt="Twitter" />
+          </a>
+          <a href="https://www.instagram.com" class="instagram" target="_blank">
+            <img src="imagenes/1485969402-instagramsocialnetworkbrandlogo_78830.png" alt="Instagram" />
+          </a>
+          <a href="https://www.youtube.com" class="youtube" target="_blank">
+            <img src="imagenes/1485968573-youtubesocialnetworkbrandlogo_78855.png" alt="YouTube" />
+          </a>
+        </div>
+      </div>
+
+      <!-- footer -->
+      <section class="bloque-doble">
+        <footer>
+          <p class="copyright">
+            Copyright LAUFE 2025 - Esta página está hecha para Proyecto Final.
+          </p>
+        </footer>
+      </section>
+
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página Web LAUFE</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="imagenes/logobusqueda.png" type="image/png" sizes="64x64" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="page-container">
+    <div class="main-content">
+
+      <!-- Sidebar oculto -->
+      <div id="sidebar" class="sidebar hidden">
+        <ul>
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </div>
+
+      <!-- Login modal -->
+      <div id="login-modal" class="login-modal hidden">
+  <form id="login-form" class="login-form" novalidate>
+    <span id="close-login" class="login-close" title="Cerrar">&times;</span>
+    <h2>Iniciar sesión</h2>
+    <input type="text" id="username" name="username" placeholder="Usuario" required />
+    <input type="password" id="password" name="password" placeholder="Contraseña" required />
+    <button type="submit">Entrar</button>
+    <button type="button" id="register-btn" class="register-button">Registrarse</button>
+    <p id="login-message" style="margin-top:5px; font-weight:600;"></p>
+  </form>
+</div>
+
+      <!-- Header -->
+      <header class="top-bar">
+  <div class="left-icons">
+    <button id="menu-btn" class="menu-btn glow-hover" aria-label="Abrir menú lateral">
+      <img src="imagenes/menu.png" alt="Menú" class="icon-btn large-icon" />
+    </button>
+    
+    <button id="user-btn" class="user-btn glow-hover" aria-label="Abrir login">
+      <img src="imagenes/icono de ususario.png" alt="Login" class="icon-btn large-icon" />
+    </button>
+    <button id="logout-btn" class="glow-hover hidden" aria-label="Cerrar sesión">
+       <img src="imagenes/cerrar.png" alt="Logout" class="icon-btn large-icon" />
+      </button>
+  </div>
+
+  <!-- Logo centrado -->
+  <div class="logo-container">
+  <a href="index.html">
+    <img src="imagenes/laufelogo.png" alt="Logo LAUFE" class="logo" />
+  </a>
+  </div>
+
+  <div class="right-icons">
+    <button id="darkmode-btn" class="glow-hover" aria-label="Cambiar modo oscuro/claro">
+      <img src="imagenes/modonoche.png" alt="Modo Oscuro" class="icon-btn large-icon" />
+    </button>
+  </div>
+</header>
+      <!-- Menú principal -->
+      <nav class="main-navbar">
+        <ul class="nav-links">
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </nav> 
+      
+      <section class="analisis">
+  <h2>Análisis de Juegos</h2>
+  <div class="analisis-lista">
+
+    <div class="analisis-card">
+      <h3 class="card-title">Cyberpunk 2077</h3>
+      <p class="mini-analisis">Cyberpunk 2077 tuvo un lanzamiento muy polémico debido a numerosos bugs y problemas de rendimiento, especialmente en consolas de pasada generación. Sin embargo, con los parches sucesivos, el juego ha mejorado notablemente y ofrece una experiencia mucho más estable.<br><br>
+Night City es un mundo abierto vibrante, lleno de vida, misiones secundarias y personajes con historias propias. La narrativa principal es profunda, con múltiples decisiones que afectan el desarrollo de la historia y los finales.<br><br>
+El sistema de combate combina armas de fuego, hacking y habilidades especiales, permitiendo distintas estrategias y estilos de juego. La banda sonora, los gráficos y la ambientación contribuyen a sumergir completamente al jugador en este mundo cyberpunk.</p>
+    </div>
+
+    <div class="analisis-card">
+      <h3 class="card-title">Elden Ring</h3>
+      <p class="mini-analisis">Elden Ring expande la fórmula clásica de los juegos soulslike con un gigantesco mundo abierto lleno de secretos y exploración libre. Cada área tiene su propio diseño, enemigos y jefes desafiantes que ponen a prueba al jugador.<br><br>
+El sistema de combate es profundo y satisfactorio, combinando armas, magia y habilidades especiales. La progresión del personaje y la personalización permiten adaptar el estilo de juego a cada jugador.<br><br>
+La historia es misteriosa y rica en lore, con fragmentos de narrativa que el jugador descubre explorando el mundo. La sensación de aventura y descubrimiento constante hace que cada partida se sienta única y emocionante.</p>
+    </div>
+
+    <div class="analisis-card">
+      <h3 class="card-title">God of War Ragnarök</h3>
+      <p class="mini-analisis">God of War Ragnarök concluye la saga nórdica de Kratos y Atreus con un relato épico y emocional. La narrativa profundiza en los personajes, sus relaciones y dilemas, ofreciendo momentos conmovedores y escenas de gran impacto.<br><br>
+El combate es intenso y estratégico, combinando ataques cuerpo a cuerpo, habilidades mágicas y armas variadas. Cada enemigo requiere distintas tácticas, lo que mantiene la acción fresca y desafiante.<br><br>
+Además, los entornos están cuidadosamente diseñados, llenos de detalles y secretos que recompensan la exploración. La combinación de historia, exploración y combate convierte a Ragnarök en una experiencia completa y memorable.</p>
+    </div>
+ 
+  </div>
+</section>
+
+    <!-- Contacto + Ubicación con iconos personalizados -->
+      <!-- Bloque unificado: contacto + redes -->
+<div class="footer-info-completa">
+  <div class="info-contacto">
+    <div class="info-item">
+      <img src="imagenes/Ubicanos.png" alt="Ubicación" class="info-icon" />
+      <span>Ubícanos: <a href="https://www.google.com/maps/place/Santa+Fe+de+la+Vera+Cruz,+Santa+Fe/" target="_blank">Santa Fe, Argentina</a></span>
+    </div>
+    <div class="info-item">
+      <img src="imagenes/Contactanos.png" alt="Contacto" class="info-icon" />
+      <span>Contáctanos: +54 342 123 1234</span>
+    </div>
+  </div>
+
+  <div class="social-icons">
+
+    <a href="acerca.html" class="acerca" title="Acerca de">
+    <img src="Imagenes/15659.png" alt="Acerca de" />
+  </a>
+    <a href="https://www.facebook.com" class="facebook" target="_blank">
+      <img src="imagenes/chatting_social_media_logo_brand_application_facebook_icon_197309.png" alt="Facebook" />
+    </a>
+    <a href="https://x.com/" class="twitter" target="_blank">
+      <img src="imagenes/1485969399-twitersocialnetworkbrandlogo_78853.png" alt="Twitter" />
+    </a>
+    <a href="https://www.instagram.com" class="instagram" target="_blank">
+      <img src="imagenes/1485969402-instagramsocialnetworkbrandlogo_78830.png" alt="Instagram" />
+    </a>
+    <a href="https://www.youtube.com" class="youtube" target="_blank">
+      <img src="imagenes/1485968573-youtubesocialnetworkbrandlogo_78855.png" alt="YouTube" />
+    </a>
+  </div>
+</div>
+<section class="bloque-doble">
+  
+      <!-- Footer -->
+      <footer>
+        <p class="copyright">
+          Copyright LAUFE 2025 - Esta página está hecha para Proyecto Final.
+        </p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página Web LAUFE</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="imagenes/logobusqueda.png" type="image/png" sizes="64x64" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="page-container">
+    <div class="main-content">
+
+      <!-- Sidebar oculto -->
+      <div id="sidebar" class="sidebar hidden">
+        <ul>
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </div>
+
+      <!-- Login modal -->
+      <div id="login-modal" class="login-modal hidden">
+  <form id="login-form" class="login-form" novalidate>
+    <span id="close-login" class="login-close" title="Cerrar">&times;</span>
+    <h2>Iniciar sesión</h2>
+    <input type="text" id="username" name="username" placeholder="Usuario" required />
+    <input type="password" id="password" name="password" placeholder="Contraseña" required />
+    <button type="submit">Entrar</button>
+    <button type="button" id="register-btn" class="register-button">Registrarse</button>
+    <p id="login-message" style="margin-top:5px; font-weight:600;"></p>
+  </form>
+</div>
+
+      <!-- Header -->
+      <header class="top-bar">
+  <div class="left-icons">
+    <button id="menu-btn" class="menu-btn glow-hover" aria-label="Abrir menú lateral">
+      <img src="imagenes/menu.png" alt="Menú" class="icon-btn large-icon" />
+    </button>
+    
+    <button id="user-btn" class="user-btn glow-hover" aria-label="Abrir login">
+      <img src="imagenes/icono de ususario.png" alt="Login" class="icon-btn large-icon" />
+    </button>
+    <button id="logout-btn" class="glow-hover hidden" aria-label="Cerrar sesión">
+       <img src="imagenes/cerrar.png" alt="Logout" class="icon-btn large-icon" />
+      </button>
+  </div>
+
+  <!-- Logo centrado -->
+  <div class="logo-container">
+  <a href="index.html">
+    <img src="imagenes/laufelogo.png" alt="Logo LAUFE" class="logo" />
+  </a>
+  </div>
+
+  <div class="right-icons">
+    <button id="darkmode-btn" class="glow-hover" aria-label="Cambiar modo oscuro/claro">
+      <img src="imagenes/modonoche.png" alt="Modo Oscuro" class="icon-btn large-icon" />
+    </button>
+  </div>
+</header>
+      <!-- Menú principal -->
+      <nav class="main-navbar">
+        <ul class="nav-links">
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </nav>
+ 
+      <section class="contenido-central">
+        <h1>Al igual que el juego, la temporada 2 de The Last of Us recibe criticas</h1>
+        <p><em>Publicado el 15 de agosto de 2025 por LAUFE</em></p>
+        <img src="Imagenes/tloucritic.jpg" alt="tlou" style="width:100%; max-width:700px; border-radius:10px; margin-top:10px;" />
+
+        <p style="margin-top:20px; text-align:left;">
+          La segunda temporada de "The Last of Us" ha recibido críticas mixtas, con elogios por su fidelidad al juego y algunas actuaciones, pero también críticas por su ritmo, guion y cambios en la narrativa en comparación con el material original.
+        </p>
+
+        <p style="text-align:left;">
+          Puntos positivos:
+
+        </p>
+
+        <p style="text-align:left;">
+          Fidelidad al juego:
+Muchos críticos reconocen que la segunda temporada intenta mantener la esencia del juego, especialmente en la adaptación de la trama principal. 
+        </p>
+
+        <p style="text-align:left;">
+          Actuaciones:
+Se destacan las actuaciones de Pedro Pascal como Joel, Isabela Merced como Dina, y Kaitlyn Dever como Abby. 
+        </p>
+
+        <p style="text-align:left;">
+          Producción:
+La serie se elogia por su alta calidad de producción, incluyendo escenarios y escenas de acción.
+        </p>
+
+        <p style="text-align:left;">
+          Puntos negativos:
+        </p>
+
+        <p style="text-align:left;">
+          Ritmo y guion:
+Se critica el ritmo lento de algunos episodios y la forma en que se desarrollan algunas tramas secundarias, especialmente en comparación con la primera temporada. 
+        </p>
+
+        <p style="text-align:left;">
+          Cambios en la narrativa:
+Algunos cambios en la narrativa, como la revelación temprana de los asesinos de Joel, restan impacto a la historia para algunos espectadores, que prefieren la incertidumbre del juego. 
+        </p>
+
+        <p style="text-align:left;">
+          Interpretación de Ellie:
+Aunque algunos actores son elogiados, otros, como Bella Ramsey como Ellie, reciben críticas por su interpretación y falta de expresividad en comparación con el personaje del juego. 
+        </p>
+
+        <p style="text-align:left;">
+          Pérdida de impacto:
+Se menciona que la serie no logra generar el mismo impacto emocional que el juego en ciertos momentos clave, como la muerte de Joel. 
+        </p>
+
+        <p style="text-align:left;">
+          En resumen: La segunda temporada de "The Last of Us" es una adaptación arriesgada que divide a la audiencia. Si bien mantiene la calidad de producción y algunas actuaciones, también presenta cambios en la narrativa y el ritmo que no han sido bien recibidos por todos, especialmente por los fanáticos del juego. 
+
+        </p>
+
+        <div style="margin-top:30px;">
+          <iframe width="100%" height="500" src="https://www.youtube.com/embed/GZH7EaPFRjc?si=v_eLDfDvvODhMZTV"
+            title="Trailer oficial" frameborder="0" allowfullscreen
+            style="border-radius:12px;"></iframe>
+        </div>
+      </section>
+    
+       <!-- Contacto + Ubicación con iconos personalizados -->
+      <!-- Bloque unificado: contacto + redes -->
+<div class="footer-info-completa">
+  <div class="info-contacto">
+    <div class="info-item">
+      <img src="imagenes/Ubicanos.png" alt="Ubicación" class="info-icon" />
+      <span>Ubícanos: <a href="https://www.google.com/maps/place/Santa+Fe+de+la+Vera+Cruz,+Santa+Fe/" target="_blank">Santa Fe, Argentina</a></span>
+    </div>
+    <div class="info-item">
+      <img src="imagenes/Contactanos.png" alt="Contacto" class="info-icon" />
+      <span>Contáctanos: +54 342 123 1234</span>
+    </div>
+  </div>
+
+  <div class="social-icons">
+
+    <a href="acerca.html" class="acerca" title="Acerca de">
+    <img src="Imagenes/15659.png" alt="Acerca de" />
+  </a>
+    <a href="https://www.facebook.com" class="facebook" target="_blank">
+      <img src="imagenes/chatting_social_media_logo_brand_application_facebook_icon_197309.png" alt="Facebook" />
+    </a>
+    <a href="https://x.com/" class="twitter" target="_blank">
+      <img src="imagenes/1485969399-twitersocialnetworkbrandlogo_78853.png" alt="Twitter" />
+    </a>
+    <a href="https://www.instagram.com" class="instagram" target="_blank">
+      <img src="imagenes/1485969402-instagramsocialnetworkbrandlogo_78830.png" alt="Instagram" />
+    </a>
+    <a href="https://www.youtube.com" class="youtube" target="_blank">
+      <img src="imagenes/1485968573-youtubesocialnetworkbrandlogo_78855.png" alt="YouTube" />
+    </a>
+  </div>
+</div>
+<section class="bloque-doble">
+  
+      <!-- Footer -->
+      <footer>
+        <p class="copyright">
+          Copyright LAUFE 2025 - Esta página está hecha para Proyecto Final.
+        </p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

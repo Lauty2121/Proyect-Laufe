@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página Web LAUFE</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="imagenes/logobusqueda.png" type="image/png" sizes="64x64" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="page-container">
+    <div class="main-content">
+
+      <!-- Sidebar oculto -->
+      <div id="sidebar" class="sidebar hidden">
+        <ul>
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </div>
+
+      <!-- Login modal -->
+      <div id="login-modal" class="login-modal hidden">
+  <form id="login-form" class="login-form" novalidate>
+    <span id="close-login" class="login-close" title="Cerrar">&times;</span>
+    <h2>Iniciar sesión</h2>
+    <input type="text" id="username" name="username" placeholder="Usuario" required />
+    <input type="password" id="password" name="password" placeholder="Contraseña" required />
+    <button type="submit">Entrar</button>
+    <button type="button" id="register-btn" class="register-button">Registrarse</button>
+    <p id="login-message" style="margin-top:5px; font-weight:600;"></p>
+  </form>
+</div>
+
+      <!-- Header -->
+      <header class="top-bar">
+  <div class="left-icons">
+    <button id="menu-btn" class="menu-btn glow-hover" aria-label="Abrir menú lateral">
+      <img src="imagenes/menu.png" alt="Menú" class="icon-btn large-icon" />
+    </button>
+    
+    <button id="user-btn" class="user-btn glow-hover" aria-label="Abrir login">
+      <img src="imagenes/icono de ususario.png" alt="Login" class="icon-btn large-icon" />
+    </button>
+    <button id="logout-btn" class="glow-hover hidden" aria-label="Cerrar sesión">
+       <img src="imagenes/cerrar.png" alt="Logout" class="icon-btn large-icon" />
+      </button>
+  </div>
+
+  <!-- Logo centrado -->
+  <div class="logo-container">
+  <a href="index.html">
+    <img src="imagenes/laufelogo.png" alt="Logo LAUFE" class="logo" />
+  </a>
+  </div>
+
+  <div class="right-icons">
+    <button id="darkmode-btn" class="glow-hover" aria-label="Cambiar modo oscuro/claro">
+      <img src="imagenes/modonoche.png" alt="Modo Oscuro" class="icon-btn large-icon" />
+    </button>
+  </div>
+</header>
+      <!-- Menú principal -->
+      <nav class="main-navbar">
+        <ul class="nav-links">
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </nav> 
+      
+
+
+<!-- Listado de Trailers -->
+<section style="padding: 20px;">
+  <h2 style="text-align:center; margin-bottom:20px;">Listado de Trailers</h2>
+
+  <div class="tabs" style="display:flex; gap:10px; justify-content:center; margin-bottom:20px;">
+  <button class="tab glow-hover active" data-tab="videojuegos">Videojuegos</button>
+  <button class="tab glow-hover" data-tab="peliculas">Películas</button>
+</div>
+
+  <div id="videojuegos" class="trailers-section active">
+    <div class="trailer-item">
+      <div class="trailer-title">Elden Ring: Shadow of the Erdtree</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/qLZenOn7WUo?si=0RyidqyZGfSLgdZE" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="trailer-item">
+      <div class="trailer-title">Hollow Knight: Silksong</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/pFAknD_9U7c" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="trailer-item">
+      <div class="trailer-title">ILL</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/Ldb4yfUZXF4?si=CdCoDXS8PrKC0iVb" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="trailer-item">
+      <div class="trailer-title">Mario Kart World</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/qOGnIJYRQ1o?si=dIGRDCdlxOKplcfG" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="trailer-item">
+      <div class="trailer-title">Donkey Kong Bananza</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/wxCQ2Ht_UKA?si=dohzmDeLf6k_q4Lk" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div id="peliculas" class="trailers-section" style="display:none;">
+    <div class="trailer-item">
+      <div class="trailer-title">Dune: Parte Dos</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/U2Qp5pL3ovA" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="trailer-item">
+      <div class="trailer-title">Joker: Folie à Deux</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/xy8aJw1vYHo" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="trailer-item">
+      <div class="trailer-title">Avatar: Fuego y Cenizas</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/yUykc63elIU?si=-18vkPERd9kdWL8C" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="trailer-item">
+      <div class="trailer-title">Depredador: Tierras Salvajes</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/7fZkuict8nc?si=MGXNq3ixS35D5MOU" allowfullscreen></iframe>
+      </div>
+    </div>
+    <div class="trailer-item">
+      <div class="trailer-title">Mortal Kombat II</div>
+      <div class="trailer-video">
+        <iframe src="https://www.youtube.com/embed/QQ7CdS-mQME?si=Wk1GtudOruAljhz2" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Estilos específicos -->
+<style>
+  .tab {
+    padding: 10px 20px;
+    background: #000000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .tab.active {
+    background: #be000a;
+  }
+
+  .trailer-item {
+    background: #000000;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+  }
+
+  .trailer-title {
+  background-color: #dbdbdb; /* gris claro */
+  color: #000;
+  padding: 10px
+}
+
+/* Modo oscuro */
+body.darkmode .trailer-title {
+  background-color: #000; /* negro */
+  color: #fff;
+}
+
+  .trailer-title:hover {
+    background: #555;
+  }
+
+  .trailer-video {
+    display: none;
+    padding: 10px;
+  }
+
+  .trailer-video iframe {
+    width: 100%;
+    height: 300px;
+    border: none;
+    border-radius: 5px;
+  }
+
+  .trailer-item.open .trailer-video {
+    display: block;
+  }
+</style>
+
+<!-- Script específico -->
+<script>
+  // Tabs
+  const tabs = document.querySelectorAll(".tab");
+  const sections = document.querySelectorAll(".trailers-section");
+
+  tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+      tabs.forEach(t => t.classList.remove("active"));
+      sections.forEach(s => s.style.display = "none");
+
+      tab.classList.add("active");
+      document.getElementById(tab.dataset.tab).style.display = "block";
+    });
+  });
+
+  // Acordeón
+  const trailerItems = document.querySelectorAll(".trailer-item");
+
+  trailerItems.forEach(item => {
+    const title = item.querySelector(".trailer-title");
+    title.addEventListener("click", () => {
+      item.classList.toggle("open");
+    });
+  });
+</script>
+      
+    <!-- Contacto + Ubicación con iconos personalizados -->
+      <!-- Bloque unificado: contacto + redes -->
+<div class="footer-info-completa">
+  <div class="info-contacto">
+    <div class="info-item">
+      <img src="imagenes/Ubicanos.png" alt="Ubicación" class="info-icon" />
+      <span>Ubícanos: <a href="https://www.google.com/maps/place/Santa+Fe+de+la+Vera+Cruz,+Santa+Fe/" target="_blank">Santa Fe, Argentina</a></span>
+    </div>
+    <div class="info-item">
+      <img src="imagenes/Contactanos.png" alt="Contacto" class="info-icon" />
+      <span>Contáctanos: +54 342 123 1234</span>
+    </div>
+  </div>
+
+  <div class="social-icons">
+
+    <a href="acerca.html" class="acerca" title="Acerca de">
+    <img src="Imagenes/15659.png" alt="Acerca de" />
+  </a>
+    <a href="https://www.facebook.com" class="facebook" target="_blank">
+      <img src="imagenes/chatting_social_media_logo_brand_application_facebook_icon_197309.png" alt="Facebook" />
+    </a>
+    <a href="https://x.com/" class="twitter" target="_blank">
+      <img src="imagenes/1485969399-twitersocialnetworkbrandlogo_78853.png" alt="Twitter" />
+    </a>
+    <a href="https://www.instagram.com" class="instagram" target="_blank">
+      <img src="imagenes/1485969402-instagramsocialnetworkbrandlogo_78830.png" alt="Instagram" />
+    </a>
+    <a href="https://www.youtube.com" class="youtube" target="_blank">
+      <img src="imagenes/1485968573-youtubesocialnetworkbrandlogo_78855.png" alt="YouTube" />
+    </a>
+  </div>
+</div>
+<section class="bloque-doble">
+  
+      <!-- Footer -->
+      <footer>
+        <p class="copyright">
+          Copyright LAUFE 2025 - Esta página está hecha para Proyecto Final.
+        </p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>

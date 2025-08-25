@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Página Web LAUFE</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="imagenes/logobusqueda.png" type="image/png" sizes="64x64" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <script defer src="script.js"></script>
+</head>
+
+<body>
+  <div class="page-container">
+    <div class="main-content">
+
+      <!-- Sidebar oculto -->
+      <div id="sidebar" class="sidebar hidden">
+        <ul>
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </div>
+
+      <!-- Login modal -->
+      <div id="login-modal" class="login-modal hidden">
+  <form id="login-form" class="login-form" novalidate>
+    <span id="close-login" class="login-close" title="Cerrar">&times;</span>
+    <h2>Iniciar sesión</h2>
+    <input type="text" id="username" name="username" placeholder="Usuario" required />
+    <input type="password" id="password" name="password" placeholder="Contraseña" required />
+    <button type="submit">Entrar</button>
+    <button type="button" id="register-btn" class="register-button">Registrarse</button>
+    <p id="login-message" style="margin-top:5px; font-weight:600;"></p>
+  </form>
+</div>
+
+      <!-- Header -->
+      <header class="top-bar">
+  <div class="left-icons">
+    <button id="menu-btn" class="menu-btn glow-hover" aria-label="Abrir menú lateral">
+      <img src="imagenes/menu.png" alt="Menú" class="icon-btn large-icon" />
+    </button>
+    
+    <button id="user-btn" class="user-btn glow-hover" aria-label="Abrir login">
+      <img src="imagenes/icono de ususario.png" alt="Login" class="icon-btn large-icon" />
+    </button>
+    <button id="logout-btn" class="glow-hover hidden" aria-label="Cerrar sesión">
+       <img src="imagenes/cerrar.png" alt="Logout" class="icon-btn large-icon" />
+      </button>
+  </div>
+
+  <!-- Logo centrado -->
+  <div class="logo-container">
+  <a href="index.html">
+    <img src="imagenes/laufelogo.png" alt="Logo LAUFE" class="logo" />
+  </a>
+  </div>
+
+  <div class="right-icons">
+    <button id="darkmode-btn" class="glow-hover" aria-label="Cambiar modo oscuro/claro">
+      <img src="imagenes/modonoche.png" alt="Modo Oscuro" class="icon-btn large-icon" />
+    </button>
+  </div>
+</header>
+      <!-- Menú principal -->
+      <nav class="main-navbar">
+        <ul class="nav-links">
+          <li><a href="noticiasbarra.html">Noticias</a></li>
+          <li><a href="analisisbarra.html">Análisis</a></li>
+          <li><a href="guiasbarra.html">Guías y Trucos</a></li>
+          <li><a href="rankingbarra.html">Ranking</a></li>
+          <li><a href="trailersbarra.html">Trailers</a></li>
+          <li><a href="foro.html">Foro</a></li>
+        </ul>
+      </nav> 
+    
+    <section class="top-juegos-historia" style="text-align:center; padding:20px;">
+  <h2 style="font-size:28px; margin-bottom:20px;">Top 20 Mejores Juegos de la Historia</h2>
+  
+  <div class="top-juegos-lista" style="display:flex; flex-wrap:wrap; justify-content:center; gap:20px;">
+    
+    <!-- Ejemplo de juego -->
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">1. The Legend of Zelda: Breath of the Wild:</h3>
+      <a href="https://www.nintendo.com/es-es/Juegos/Juegos-de-Nintendo-Switch/The-Legend-of-Zelda-Breath-of-the-Wild-1173609.html?srsltid=AfmBOoqdnS9oDbU1vIZMN4fToiDmwe-k8fpTm87lddVsNbyFbwnPgitP" target="_blank">
+        <img src="imagenes/The_Legend_of_Zelda_Breath_of_the_Wild.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de mundo abierto que ha sido elogiado por su libertad, exploración y diseño de mundo. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">2. Tetris</h3>
+      <a href="https://play.tetris.com/" target="_blank">
+        <img src="imagenes/tetris.png" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un clásico atemporal que ha entretenido a generaciones de jugadores con su simple pero adictiva mecánica de juego. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">3. Grand Theft Auto V</h3>
+      <a href="https://www.rockstargames.com/es/gta-v" target="_blank">
+        <img src="imagenes/GTAV.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de mundo abierto con una historia convincente, personajes memorables y un gran mundo para explorar. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">4. The Last of Us</h3>
+      <a href="https://www.playstation.com/en-us/the-last-of-us/" target="_blank">
+        <img src="imagenes/The_Last_of_Us_Part_I_cover.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego narrativo aclamado por su historia emocional, personajes bien desarrollados y jugabilidad intensa. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">5. Half-Life 2</h3>
+      <a href="https://store.steampowered.com/app/220/HalfLife_2/?l=spanish" target="_blank">
+        <img src="imagenes/hl2.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de disparos en primera persona con una narrativa innovadora, física innovadora y un mundo futurista detallado. </p>
+    </div>
+
+   <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">6. Metal Gear Solid 3</h3>
+      <a href="https://store.steampowered.com/agecheck/app/2131650/?l=spanish" target="_blank">
+        <img src="imagenes/mgs3.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de sigilo con una historia compleja, personajes carismáticos y una jugabilidad innovadora. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">7. Final Fantasy VII Remake</h3>
+      <a href="https://store.steampowered.com/app/1462040/FINAL_FANTASY_VII_REMAKE_INTERGRADE/?l=spanish" target="_blank">
+        <img src="imagenes/FFVIIRemake.png" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un JRPG clásico remasterisado, conocido por su historia épica, personajes inolvidables y banda sonora icónica. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">8. The Witcher 3: Wild Hunt</h3>
+      <a href="https://store.steampowered.com/agecheck/app/292030/?l=spanish" target="_blank">
+        <img src="imagenes/Witcher_3_cover_art.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de rol con un mundo vasto y detallado, una historia profunda y personajes complejos. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">9. Red Dead Redemption 2</h3>
+      <a href="https://www.rockstargames.com/es/reddeadredemption2" target="_blank">
+        <img src="imagenes/Red_Dead_Redemption_II.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de mundo abierto con una ambientación en el oeste americano, una historia emotiva y una atención al detalle impresionante. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">10. Super Mario World</h3>
+      <a href="https://mario.nintendo.com/es/history/" target="_blank">
+        <img src="imagenes/mkw.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un clásico de plataformas de Nintendo que definió el género y sigue siendo muy querido por su diseño de niveles y jugabilidad. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">11. The Elder Scrolls V: Skyrim</h3>
+      <a href="https://store.steampowered.com/agecheck/app/489830/?l=spanish" target="_blank">
+        <img src="imagenes/The_Elder_Scrolls_5_Skyrim_capa.png" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de rol de mundo abierto con una enorme cantidad de contenido, libertad para explorar y personalizar al personaje. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">12. Super Metroid</h3>
+      <a href="https://www.nintendo.com/es-es/Juegos/Super-Nintendo/Super-Metroid-279613.html?srsltid=AfmBOoo0TDGNeExMmhYCpnTTVCgDIUA6ZKGn--4jjM0us57ffSZKVPm1" target="_blank">
+        <img src="imagenes/supermetroid.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de acción y aventura con exploración, un diseño de niveles ingenioso y una atmósfera envolvente. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">13. Halo: Combat Evolved</h3>
+      <a href="https://store.steampowered.com/agecheck/app/1064221/?l=spanish" target="_blank">
+        <img src="imagenes/Halo_-_Combat_Evolved_(XBox_version_-_box_art).jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de disparos en primera persona que revolucionó el género en consolas y que sigue siendo muy popular. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">14. World of Warcraft</h3>
+      <a href="https://worldofwarcraft.blizzard.com/es-es/" target="_blank">
+        <img src="imagenes/World_of_Warcraft.png" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un MMORPG que definió el género y que sigue siendo muy popular gracias a su gran comunidad y contenido. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">15. Doom</h3>
+      <a href="https://store.steampowered.com/app/2280/DOOM__DOOM_II/?l=spanish" target="_blank">
+        <img src="imagenes/doom.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un clásico de disparos en primera persona que popularizó el género y que sigue siendo muy influyente. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">16. Street Fighter II</h3>
+      <a href="https://www.nintendo.com/es-ar/store/products/ultra-street-fighter-ii-the-final-challengers-switch/?srsltid=AfmBOooI0eKG0hIPFHNlh3wfKV2R3gSGFwwtAoaJ3tbqc3EUPe3tqs_-" target="_blank">
+        <img src="imagenes/sf2.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de lucha que definió el género y que sigue siendo muy popular por su jugabilidad y personajes. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">17. Diablo II</h3>
+      <a href="https://diablo2.blizzard.com/es-es/" target="_blank">
+        <img src="imagenes/Diablo_II_Coverart.png" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de rol de acción que popularizó el género ahora remasterisado y que sigue siendo muy querido por su jugabilidad y atmósfera. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">18. Baldur's Gate 3</h3>
+      <a href="https://store.steampowered.com/app/1086940/Baldurs_Gate_3/" target="_blank">
+        <img src="imagenes/bg3.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un RPG de gran éxito reciente que ha sido elogiado por su profundidad, narrativa y libertad de elección. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">19. Mario Kart 64</h3>
+      <a href="https://mario.fandom.com/es/wiki/Mario_Kart_64" target="_blank">
+        <img src="imagenes/mk64.jpg" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px; ">Un juego de carreras arcade que definió el género y que sigue siendo muy popular por su jugabilidad multijugador. </p>
+    </div>
+
+    <div class="juego-card" style="text-align:center; max-width:220px;">
+      <h3 style="font-size:18px; margin-bottom:8px;">20. Fallout 3</h3>
+      <a href="https://store.steampowered.com/app/22300/Fallout_3/?l=spanish" target="_blank">
+        <img src="imagenes/fallout3.png" alt="Counter Strike 2" style="width:100%; max-width:200px; height:auto; display:block; margin:0 auto 10px;">
+      </a>
+      <p style="font-size:14px;">Un juego de rol de mundo abierto con una ambientación post-apocalíptica, una historia absorbente y una gran libertad de exploración. </p>
+    </div>
+    
+  </div>
+</section>
+    
+    <!-- Contacto + Ubicación con iconos personalizados -->
+      <!-- Bloque unificado: contacto + redes -->
+<div class="footer-info-completa">
+  <div class="info-contacto">
+    <div class="info-item">
+      <img src="imagenes/Ubicanos.png" alt="Ubicación" class="info-icon" />
+      <span>Ubícanos: <a href="https://www.google.com/maps/place/Santa+Fe+de+la+Vera+Cruz,+Santa+Fe/" target="_blank">Santa Fe, Argentina</a></span>
+    </div>
+    <div class="info-item">
+      <img src="imagenes/Contactanos.png" alt="Contacto" class="info-icon" />
+      <span>Contáctanos: +54 342 123 1234</span>
+    </div>
+  </div>
+
+  <div class="social-icons">
+
+    <a href="acerca.html" class="acerca" title="Acerca de">
+    <img src="Imagenes/15659.png" alt="Acerca de" />
+  </a>
+    <a href="https://www.facebook.com" class="facebook" target="_blank">
+      <img src="imagenes/chatting_social_media_logo_brand_application_facebook_icon_197309.png" alt="Facebook" />
+    </a>
+    <a href="https://x.com/" class="twitter" target="_blank">
+      <img src="imagenes/1485969399-twitersocialnetworkbrandlogo_78853.png" alt="Twitter" />
+    </a>
+    <a href="https://www.instagram.com" class="instagram" target="_blank">
+      <img src="imagenes/1485969402-instagramsocialnetworkbrandlogo_78830.png" alt="Instagram" />
+    </a>
+    <a href="https://www.youtube.com" class="youtube" target="_blank">
+      <img src="imagenes/1485968573-youtubesocialnetworkbrandlogo_78855.png" alt="YouTube" />
+    </a>
+  </div>
+</div>
+<section class="bloque-doble">
+  
+      <!-- Footer -->
+      <footer>
+        <p class="copyright">
+          Copyright LAUFE 2025 - Esta página está hecha para Proyecto Final.
+        </p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
